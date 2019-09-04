@@ -1,4 +1,4 @@
-# RPC
+## RPC description
 
 mining_getJob
 
