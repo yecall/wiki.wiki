@@ -1,1 +1,3 @@
-Welcome to the wiki wiki!
+RPC
+mining_getJob
+mining_submitJob
