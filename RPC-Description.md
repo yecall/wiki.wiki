@@ -1,4 +1,6 @@
 ## mining_getJob
+Get a job (a template with an unknow work_proof which should be provide by a miner later)
+
 ### request:
 
 - method: mining_getJob
@@ -19,6 +21,7 @@
     "header": {
       "digest": {
         "logs": [
+          //you can get shard_num,m shard_count in this digest item
           "0x002802000000000004000000"
         ]
       },
