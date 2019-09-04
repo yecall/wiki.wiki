@@ -47,6 +47,7 @@ Submit a job (a mining result with a **nonce** or **multi** work_proof)
 - method: mining_getJob
 - params: 
   - job result
+nonce proof
 ```json
 {
 	"digest_item": {
@@ -61,6 +62,25 @@ Submit a job (a mining result with a **nonce** or **multi** work_proof)
 		}
 	},
 	"hash": "0x2f9f279997f6da548ad0aebddf3d8f6ff5e5ff292042f1df4b23cd406f486c40"
+}
+```
+or multi proof
+```json
+{
+	"digest_item": {
+		"authority_id": "5FA9nQDVg267DEd8m1ZypXLBnvN7SFxYwV7ndqSYGiN9TTpu",
+		"difficulty": "0x142b5ede0adbbc165220cc14dccfca6359f8501db612db79f4363665cf0cc",
+		"timestamp": "0x16cf23cc8df",
+		"work_proof": {
+			"Multi": {
+				"extra_data": "0x010203040506",
+				"merkle_proof": "0x0708090a0b0c",
+				"merkle_root": "0x150bb6eaccbbe063541a313834a1a9e8ead4c3247a9c164197fed7b15a535386",
+				"nonce": "0x400"
+			}
+		}
+	},
+	"hash": "0x57efb2dc0ef47406971fd8ac71a4d004cc91fc90794c54702a5f164ed959433a"
 }
 ```
 
