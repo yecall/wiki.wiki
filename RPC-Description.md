@@ -1,3 +1,35 @@
 ## mining_getJob
+### request:
+
+- method: mining_getJob
+- params: 
+
+### response:
+```json
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "digest_item": {
+      "authority_id": "5FA9nQDVg267DEd8m1ZypXLBnvN7SFxYwV7ndqSYGiN9TTpu",
+      "difficulty": "0x5454c33af10ff0482071255b2da8a8b3bf0ecffd174328fe2ea845b614fca",
+      "timestamp": "0x16cfaecae07",
+      "work_proof": "Unknown"
+    },
+    "hash": "0x78d5ec86c23d919ba2a3e7cd89b4beb46df610d6657f36f93d542d52b05503ca",
+    "header": {
+      "digest": {
+        "logs": [
+          "0x002802000000000004000000"
+        ]
+      },
+      "extrinsicsRoot": "0x33b7e62651d349231b4f3d38f376d243cd38699357abcb523ece589c43ed7850",
+      "number": "0xcc0",
+      "parentHash": "0x00012c5a7696e8ee61f69afc94044b27fe24bc57495dbeb8ef1afb49a8b093e1",
+      "stateRoot": "0x4ac0b2fd5f59a87011dd9ad6973fb17a3fe6ce014b8cdfddf1eaa59e0bec9afc"
+    }
+  },
+  "id": 1
+}
+```
 
 ## mining_submitJob
