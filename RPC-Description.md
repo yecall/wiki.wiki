@@ -46,7 +46,7 @@ Submit a job (a mining result with a **nonce** or **multi** work_proof)
 
 - method: mining_getJob
 - params: 
--- a
+  - a
 
 ### Response:
 ```json
