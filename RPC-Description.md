@@ -46,7 +46,23 @@ Submit a job (a mining result with a **nonce** or **multi** work_proof)
 
 - method: mining_getJob
 - params: 
-  - a
+  - job result
+```json
+{
+	"digest_item": {
+		"authority_id": "5FA9nQDVg267DEd8m1ZypXLBnvN7SFxYwV7ndqSYGiN9TTpu",
+		"difficulty": "0x141d60fdeba093869f5954234b8342c79970d5ba5d2846fbb3c25eb2d9514",
+		"timestamp": "0x16cf64df6d3",
+		"work_proof": {
+			"Nonce": {
+				"extra_data": "0x010203040506",
+				"nonce": "0x400"
+			}
+		}
+	},
+	"hash": "0x2f9f279997f6da548ad0aebddf3d8f6ff5e5ff292042f1df4b23cd406f486c40"
+}
+```
 
 ### Response:
 ```json
