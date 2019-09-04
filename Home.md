@@ -1,5 +1,2 @@
-## RPC description
-
-mining_getJob
-
-mining_submitJob
+## RPC Description
+[Browse](RPC Description)
