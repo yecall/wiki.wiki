@@ -3,14 +3,14 @@
 - [mining_submitJob](#mining_submitJob)
 
 ## mining_getJob
-Get a job (a template with an unknow work_proof which should be provide by a miner later)
+Get a job (a template with an unknow work_proof which should be provided by a miner later)
 
-### request:
+### Request:
 
 - method: mining_getJob
 - params: 
 
-### response:
+### Response:
 ```json
 {
   "jsonrpc": "2.0",
@@ -40,3 +40,15 @@ Get a job (a template with an unknow work_proof which should be provide by a min
 ```
 
 ## mining_submitJob
+Submit a job (a mining result with a **nonce** or **multi** work_proof)
+
+### Request:
+
+- method: mining_getJob
+- params: 
+-- a
+
+### Response:
+```json
+TODO
+```
