@@ -1,3 +1,7 @@
+## Table of Contents
+- [mining_getJob](#mining_getJob)
+- [mining_submitJob](#mining_submitJob)
+
 ## mining_getJob
 Get a job (a template with an unknow work_proof which should be provide by a miner later)
 
