@@ -52,9 +52,6 @@ nonce proof
 ```json
 {
 	"digest_item": {
-		"authority_id": "5FA9nQDVg267DEd8m1ZypXLBnvN7SFxYwV7ndqSYGiN9TTpu",
-		"difficulty": "0x141d60fdeba093869f5954234b8342c79970d5ba5d2846fbb3c25eb2d9514",
-		"timestamp": "0x16cf64df6d3",
 		"work_proof": {
 			"Nonce": {
 				"extra_data": "0x010203040506",
@@ -69,9 +66,6 @@ or multi proof
 ```json
 {
 	"digest_item": {
-		"authority_id": "5FA9nQDVg267DEd8m1ZypXLBnvN7SFxYwV7ndqSYGiN9TTpu",
-		"difficulty": "0x142b5ede0adbbc165220cc14dccfca6359f8501db612db79f4363665cf0cc",
-		"timestamp": "0x16cf23cc8df",
 		"work_proof": {
 			"Multi": {
 				"extra_data": "0x010203040506",
