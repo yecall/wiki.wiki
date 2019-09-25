@@ -25,7 +25,6 @@ Get a job (a template with an unknow work_proof which should be provided by a mi
     "header": {
       "digest": {
         "logs": [
-          /* you can get shard_num,m shard_count in this digest item. */
           "0x002802000000000004000000"
         ]
       },
@@ -69,7 +68,7 @@ or multi proof
 		"work_proof": {
 			"Multi": {
 				"extra_data": "0x010203040506",
-				"merkle_proof": "0x0708090a0b0c",
+				"merkle_proof": ["0xa2cc122f493aeba2620bbb28597a097abace9b06f2e694aee28957f658cb2fc1", "0x8438b0d941bcc7a33e296f07393103e83e31c603897de881e869a3e60c516412"],
 				"merkle_root": "0x150bb6eaccbbe063541a313834a1a9e8ead4c3247a9c164197fed7b15a535386",
 				"nonce": "0x400"
 			}
