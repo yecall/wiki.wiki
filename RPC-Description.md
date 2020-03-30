@@ -1,16 +1,22 @@
 ## Table of Contents
+- [Node RPC](#node_rpc)
+- [mining_getJob](#mining_getJob)
+- [mining_submitJob](#mining_submitJob)
+- [Switch RPC](#switch_rpc)
 - [mining_getJob](#mining_getJob)
 - [mining_submitJob](#mining_submitJob)
 
-## mining_getJob
+## Node RPC
+
+### mining_getJob
 Get a job (a template with an unknow work_proof which should be provided by a miner later)
 
-### Request:
+#### Request:
 
 - method: mining_getJob
 - params: 
 
-### Response:
+#### Response:
 ```json
 {
   "jsonrpc": "2.0",
@@ -38,10 +44,10 @@ Get a job (a template with an unknow work_proof which should be provided by a mi
 }
 ```
 
-## mining_submitJob
+### mining_submitJob
 Submit a job (a mining result with a **nonce** or **multi** work_proof)
 
-### Request:
+#### Request:
 
 - method: mining_getJob
 - params: 
@@ -78,7 +84,39 @@ or multi proof
 }
 ```
 
-### Response:
+#### Response:
 ```json
 TODO
+```
+
+## Switch RPC
+
+### mining_getJob
+Get a job
+#### Request:
+
+- method: mining_getJob
+- params: 
+
+#### Response:
+```json
+TODO
+```
+
+### mining_submitJob
+Submit a job
+
+#### Request:
+
+- method: mining_getJob
+- params: 
+  - job result
+
+```json
+TODO
+```
+
+#### Response:
+```json
+{}
 ```
