@@ -1,5 +1,7 @@
-English
-[中文版](#title-cn)
+- [English](#title-en)
+- [中文版](#title-cn)
+
+# <h2 id="title-en"></h2>
 
 
 # <h2 id="title-cn">悬赏招募！YeeCo诚邀开发者，六大赏金任务等你挑战</h2>
