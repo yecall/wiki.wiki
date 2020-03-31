@@ -1,7 +1,7 @@
-- [English](#title-en)
-- [中文版](#title-cn)
+- [English](#en)
+- [中文版](#cn)
 
-# <h2 id="title-en">Recruitment with rewards! YeeCo invites developers, six bounty tasks are waiting for you to challenge</h2>
+# <h2 id="en">Recruitment with rewards! YeeCo invites developers, six bounty tasks are waiting for you to challenge</h2>
 
 On March 31, YeeCo ushered in an important node of the Testnet release and initially built the ecological infrastructure on the chain. Meanwhile, YeeCo officially launched the developer recruitment plan and invited community developers to build the ecosystem.
 
@@ -78,7 +78,7 @@ Connect YEE official network to the exchange, and facilitate the exchange to pro
   - Meet high availability and high throughput, transaction synchronization delay within 1 minute.
 
 
-# <h2 id="title-cn">悬赏招募！YeeCo诚邀开发者，六大赏金任务等你挑战</h2>
+# <h2 id="cn">悬赏招募！YeeCo诚邀开发者，六大赏金任务等你挑战</h2>
 
   3月31日，YeeCo迎来测试网上线的重要节点，初步构建出链上生态的基础设施，与此同时，YeeCo也正式开启开发者招募计划，邀请社区开发者共建生态体系。
 本次官方共推出六个赏金任务，涉及插件钱包开发、App钱包开发、矿池程序开发等内容，感兴趣的开发者请发送姓名、GitHub、邮箱、选择任务、团队信息等内容通过报名通道发送给我们，并加入我们的开发者社区！
