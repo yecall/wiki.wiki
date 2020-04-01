@@ -25,7 +25,7 @@ Create a chrome plugin wallet that can generate public and private keys, sign tr
 
 ## Bounty task No.2: APP wallet
 - Core demand
-  - Integrate Yee wallet into the app wallet of open operation, including: mytoken, imtoken, banko, etc.
+  - Integrate Yee wallet into the app wallet of open operation, including:imtoken, banko, etc.
 
 - Basic tasks—300000YEE
   - Support to generate mnemonic words according to HD wallet standards, import mnemonic words, and locally encrypting and saving mnemonics according to the password entered by the user.
@@ -97,7 +97,7 @@ Connect YEE official network to the exchange, and facilitate the exchange to pro
   - 离线生成交易，导出交易，及在线发送交易至主网。
 
 ## 赏金任务二：APP钱包
-- 核心需求：将YEE钱包集成进市场公开运营的APP钱包内，包括：MyToken，ImToken，Banko等。
+- 核心需求：将YEE钱包集成进市场公开运营的APP钱包内，包括：ImToken，Banko等。
 - 基础任务—300000YEE
   - 支持按照HD钱包标准生成助记词，导入助记词，根据用户输入的密码本地加密保存助记词
   - 支持币余额查看，转账，交易记录查看
