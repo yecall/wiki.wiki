@@ -6,14 +6,13 @@ Banko钱包将率先支持创建YeeCo主网地址，及YEE-Erc20代币转换至Y
 
 创建HD钱包，并在【资产】中添加新币种YEE-YeeCo，获取YeeCo主网地址。（如下图所示）
 
-![](a)
+<img src="https://s1.ax1x.com/2020/07/27/ai7Iwd.png" alt="ai7Iwd.png" border="0" height="500" />
 
 ## 第二步：
 
 点击【应用】标签，通过Banner进入转换网关，并将钱包切换为存储有Yee-Erc20地址。（如下图所示）
 
-![](a)
-![](a)
+<img src="https://s1.ax1x.com/2020/07/27/ai7oTA.png" alt="ai7oTA.png" border="0" height="500" />
 
 ## 第三步：
 
@@ -23,6 +22,4 @@ Banko钱包将率先支持创建YeeCo主网地址，及YEE-Erc20代币转换至Y
 
 确认转换金额，确认登记，等待下周二接收YEE-YeeCo。（如下图所示）
 
-![](a)
-![](a)
-![](a)
+<img src="https://s1.ax1x.com/2020/07/27/ai75eH.png" alt="ai75eH.png" border="0" height="500" />
